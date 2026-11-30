@@ -3,5 +3,5 @@
 # a PR that updates this file. An empty value makes build_tools/ensure_image.sh
 # build the image on the runner from docker/ instead (tagged by content hash).
 # The extended image is always built on the runner.
-test=ghcr.io/levxn/vision-pack-test/test@sha256:a4cd20d9e0f1775277578c98f37f08ad4fcdd5d1d9a447da25d887d81c839b32
-media=ghcr.io/levxn/vision-pack-test/media@sha256:de1659cd70252f41c4b45bfaeac4e4ff858d57f40a51d2b54e77b3a5ab0637a6
+test=ghcr.io/levxn/vision-pack-test/test@sha256:818f8c4e31397e7a9fdcd1c9d57aef3b7f3bf4528e1c20f4aebb80426ecee4b7
+media=ghcr.io/levxn/vision-pack-test/media@sha256:4d1b2ef6f36b7d8de25eda8211a03f340e04b321e73e66470d9f20f18178a256
