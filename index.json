@@ -1564,7 +1564,7 @@
    "night": "2026-12-16",
    "dir": "nightly/2026-12-16",
    "event": "schedule",
-   "run_id": "49716738679",
+   "run_id": "49883896808",
    "tier": "comprehensive",
    "gfx": "",
    "verdict": "red",
@@ -1573,10 +1573,9 @@
    "sha": "ef871403eb794afc613c43da8aac02bf10f993f6",
    "fingerprint": "5c2499916047a117",
    "counts": {
-    "pass": 128,
+    "pass": 129,
     "still_failing": 10,
     "fixed": 10,
-    "new_failure": 1,
     "known_fail": 5,
     "infra_error": 9
    },
