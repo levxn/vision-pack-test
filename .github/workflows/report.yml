@@ -147,7 +147,7 @@ jobs:
 
       - name: Test results (annotations)
         if: ${{ !cancelled() }}
-        uses: EnricoMi/publish-unit-test-result-action@7622c5bf3d112a72ab4fa3951c2aa5723d8ab92d # v2.25.0
+        uses: EnricoMi/publish-unit-test-result-action@da5b7be67623cd59bbbd1a0ce4f022050a55605f # v2.26.0
         with:
           files: ${{ runner.temp }}/downloaded/**/junit/*.xml
           check_run: false
@@ -189,7 +189,7 @@ jobs:
             sleep $((i * 5))
           done
 
-      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
         with:
           path: ${{ runner.temp }}/history
 
@@ -201,7 +201,7 @@ jobs:
           num="$(gh issue list -R "${GITHUB_REPOSITORY}" --state open --search '"Nightly QA status" in:title' \
             --json number,title --jq '[.[] | select(.title == "Nightly QA status")][0].number // empty')"
           echo "number=${num}" >> "$GITHUB_OUTPUT"
-      - uses: peter-evans/create-issue-from-file@fca9117c27cdc29c6c4db3b86c48e4115a786710 # v6.0.0
+      - uses: peter-evans/create-issue-from-file@317443de07254248210a7c9e4ecd6633ed4822fa # v6.1.0
         with:
           title: Nightly QA status
           content-filepath: ${{ runner.temp }}/summary.md
