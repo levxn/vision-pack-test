@@ -1,7 +1,7 @@
 {
  "schema": 1,
  "night": "2026-12-31",
- "generated_at": "2026-12-31T17:38:27+00:00",
+ "generated_at": "2026-12-31T23:10:15+00:00",
  "run": {
   "tag": "nightly-20261015",
   "version": "10.2.0-20261015",
@@ -10,7 +10,7 @@
   "fingerprint": "5c2499916047a117",
   "tier": "comprehensive",
   "gfx": "",
-  "run_url": "https://github.com/levxn/vision-pack-test/actions/runs/53005187644",
+  "run_url": "https://github.com/levxn/vision-pack-test/actions/runs/53049681140",
   "report_url": "https://levxn.github.io/vision-pack-test/nightly/2026-12-31/",
   "upstream": {
    "status": "not-found"
@@ -86,7 +86,7 @@
    "suite": "packaging",
    "missing": false,
    "no_gpu": false,
-   "wall_seconds": 67,
+   "wall_seconds": 76,
    "total": 154,
    "classes": {
     "pass": 128,
